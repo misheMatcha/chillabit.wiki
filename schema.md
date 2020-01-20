@@ -36,14 +36,17 @@
 | updated_at     | datetime      | not null                  |
 * `artist_id` references `artists`
 * index on `artist_id, unique: true`
-* 
 
 ## `tracks`
 | column name    | data type     | details                   |
 | -------------  | ------------- | :---------------------    |
 | id             | integer       | not null, primary key     |
 | name           | string        | not null, indexed, unique |
-| follower_id    | string        | not null, indexed         |
+| album_id       | integer       | not null, indexed, unique |
+| artist_id      | integer       | not null, indexed, unique |
 | created_at     | datetime      | not null                  |
 | updated_at     | datetime      | not null                  |
-* `follower_id` references `users`
+* `album_id` references `albums`
+* `artist_id` references `artists`
+* index on `album_id, unique: true`
+* index on `artist_id, unique: true`
