@@ -50,3 +50,8 @@
 * `artist_id` references `artists`
 * index on `album_id, unique: true`
 * index on `artist_id, unique: true`
+
+## `genre`
+| column name    | data type     | details                   |
+| -------------  | ------------- | :---------------------    |
+| id             | integer       | not null, primary key     |
