@@ -14,16 +14,6 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `artists`
-| column name    | data type     | details                   |
-| -------------  | ------------- | :---------------------    |
-| id             | integer       | not null, primary key     |
-| name           | string        | not null, indexed, unique |
-| user_id        | integer       | not null, indexed         |
-| created_at     | datetime      | not null                  |
-| updated_at     | datetime      | not null                  |
-* index on `listener_id`
-
 ## `album`
 | column name    | data type     | details                   |
 | -------------  | ------------- | :---------------------    |
@@ -34,6 +24,7 @@
 | artist_id      | integer       | not null, indexed         |
 | created_at     | datetime      | not null                  |
 | updated_at     | datetime      | not null                  |
+* `artist_id` references `users`
 * index on `artist_id`
 
 ## `tracks`
@@ -45,6 +36,7 @@
 | artist_id      | integer       | not null, indexed         |
 | created_at     | datetime      | not null                  |
 | updated_at     | datetime      | not null                  |
+* `artist_id` references `users`
 * index on `album_id`
 * index on `artist_id`
 * `add_index :tracks, [:artist_id, :name], unique: true`
