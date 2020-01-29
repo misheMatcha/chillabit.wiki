@@ -19,10 +19,9 @@
 | -------------  | ------------- | :---------------------    |
 | id             | integer       | not null, primary key     |
 | name           | string        | not null, indexed, unique |
-| listner_id     | integer       | not null, indexed         |
+| user_id        | integer       | not null, indexed         |
 | created_at     | datetime      | not null                  |
 | updated_at     | datetime      | not null                  |
-* `listner_id` references `users`
 * index on `listener_id`
 
 ## `album`
@@ -35,7 +34,6 @@
 | artist_id      | integer       | not null, indexed         |
 | created_at     | datetime      | not null                  |
 | updated_at     | datetime      | not null                  |
-* `artist_id` references `artists`
 * index on `artist_id`
 
 ## `tracks`
@@ -47,8 +45,6 @@
 | artist_id      | integer       | not null, indexed         |
 | created_at     | datetime      | not null                  |
 | updated_at     | datetime      | not null                  |
-* `album_id` references `albums`
-* `artist_id` references `artists`
 * index on `album_id`
 * index on `artist_id`
 * `add_index :tracks, [:artist_id, :name], unique: true`
