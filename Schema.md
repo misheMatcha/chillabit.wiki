@@ -30,28 +30,25 @@
 | -------------  | ------------- | :---------------------    |
 | id             | integer       | not null, primary key     |
 | name           | string        | not null, indexed         |
-| single         | boolean       | not null, indexed         |
-| artist_id      | integer       | not null, indexed, unique |
+| single         | boolean       | not null                  |
+| genre          | string        | not null, indexed         |
+| artist_id      | integer       | not null, indexed         |
 | created_at     | datetime      | not null                  |
 | updated_at     | datetime      | not null                  |
 * `artist_id` references `artists`
-* index on `artist_id, unique: true`
+* index on `artist_id`
 
 ## `tracks`
 | column name    | data type     | details                   |
 | -------------  | ------------- | :---------------------    |
 | id             | integer       | not null, primary key     |
-| name           | string        | not null, indexed, unique |
-| album_id       | integer       | not null, indexed, unique |
-| artist_id      | integer       | not null, indexed, unique |
+| name           | string        | not null, indexed         |
+| album_id       | integer       | not null, indexed         |
+| artist_id      | integer       | not null, indexed         |
 | created_at     | datetime      | not null                  |
 | updated_at     | datetime      | not null                  |
 * `album_id` references `albums`
 * `artist_id` references `artists`
-* index on `album_id, unique: true`
-* index on `artist_id, unique: true`
-
-## `genre`
-| column name    | data type     | details                   |
-| -------------  | ------------- | :---------------------    |
-| id             | integer       | not null, primary key     |
+* index on `album_id`
+* index on `artist_id`
+* `add_index :tracks, [:artist_id, :name], unique: true`
