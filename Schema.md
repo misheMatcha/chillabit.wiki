@@ -52,3 +52,15 @@
 * index on `album_id`
 * index on `artist_id`
 * `add_index :tracks, [:artist_id, :name], unique: true`
+
+## `comments`
+| column name    | data type     | details                   |
+| -------------  | ------------- | :---------------------    |
+| id             | integer       | not null, primary key     |
+| body           | text          | not null                  |
+| track_id       | integer       | not null, indexed         |
+| user_id        | integer       | not null, indexed         |
+| created_at     | datetime      | not null                  |
+| updated_at     | datetime      | not null                  |
+* index on `track_id`
+* index on `user_id`
