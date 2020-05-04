@@ -4,84 +4,82 @@
     users: {
       1: {
         id: 1,
-        username: "nani_means_what",
-        email: "amanda@hugnkiss.com"
+        username: "roy",
+        email: "roy@chillabit.com",
+        profile: "active storage url"
       },
       2: {
-        id: 4,
-        username: "inconceivable",
-        email: "princess@bride.net"
+        id: 2,
+        username: "jenn",
+        email: "jenn@chillabit.com",
+        profile: "active storage url"
       },
       3: {
-        id: 20,
-        username: "chewchoochu",
-        email: "thomas@aol.com"
+        id: 3
+        username: "moss",
+        email: "moss@chillabit.com",
+        profile: "active storage url"
       },
       4: {
-        id: 69,
-        username: "enigmaticP3nGu1nz",
-        email: "happyfeet@shinee.io"
-      }
-    },
-
-    artists: {
-      1: {
-        id: 1,
-        name: "Kazukii"
+        id: 4,
+        username: "harold",
+        email: "harold@chillabit.com",
+        profile: "active storage url"
       },
-      9: {
-        id: 9,
-        name: "Kisnou"
+      5: {
+        id: 5,
+        username: "ocha",
+        email: "ocha@chillabit.com",
+        profile: "active storage url"
       },
-      10: {
-        id: 10,
-        name: "Andy Leech"
+      6: {
+        id: 6,
+        username: "cyberchase",
+        email: "cyberchase@chillabit.com",
+        profile: "active storage url"
       }
     },
 
     albums: {
       20: {
         id: 20,
-        name: "Need",
+        name: "love story",
         yr: 2017,
-        single: true,
-        artist_id: 1
-      },
-      22: {
-        id: 22,
-        name: "Glow to Last",
-        yr: 2018,
         single: false,
-        artist_id: 9
-      }
-      31: {
-        id: 31,
-        name: "Thinking of You",
-        yr: 2017,
-        single: true,
-        artist_id: 10
+        artist_id: 1
       }
     },
 
     tracks: {
-      43: {
-        id: 43,
-        name: "Need",
+      1: {
+        id: 1,
+        name: "iridscnt",
+        genre: "lofi",
+        tags: ["chill", "lofi", "sleepy time"],
+        desc: `19 new songs <3
+          I have put every drop of my creativity and time into this project.
+          Thx for listening I really appreciate you.
+
+          Digital DL:
+            ochamusic.bandcamp.com/releases
+            
+          Merch: teespring.com/stores/ochashop`,
+        cover: "active storage url",
+        trackUrls: ["active storage url"],
         album_id: 20,
-        artist_id: 1
+        artist_id: 5
       },
-      47: {
-        id: 47,
-        name: "Glow to Last",
-        album_id: 22,
-        artist_id: 9
+      2: {
+        id: 2,
+        name: "patience",
+        genre: "vaporwave",
+        tags: ["win98", "aol", "good-bye"],
+        desc: `back to the past`,
+        cover: "active storage url",
+        trackUrls: ["active storage url"],
+        album_id: null,
+        artist_id: 6
       },
-      59: {
-        id: 59,
-        name: "Thinking of You",
-        album_id: 31,
-        artist_id: 10
-      }
     },
 
     genres: {
@@ -94,7 +92,7 @@
   },
 
   ui: {
-    -empty for now-
+    modal: null
   },
 
   errors: {
